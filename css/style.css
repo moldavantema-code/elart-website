@@ -455,3 +455,10 @@ a.tel{text-decoration:none}
 @media (max-width:820px){.tgf.xmas .tgf-in{grid-template-columns:1fr}}
 .quotes.q4{grid-template-columns:repeat(2,1fr)}
 @media (max-width:820px){.quotes.q4{grid-template-columns:1fr}}
+/* Google reviews links */
+.kind .g-link{text-decoration:none}
+.kind .g-link:hover span{color:var(--ink)}
+.g-cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 24px;margin-top:40px}
+.g-cta .btn{text-align:center;line-height:1.5}
+.g-cta span{font-size:14px;color:var(--mute)}
+.g-cta span a{color:var(--ink)}
