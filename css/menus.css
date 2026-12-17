@@ -144,3 +144,11 @@
 .big-ask .btn{background:#e3b04b;border-color:#e3b04b;color:var(--ink)}
 .big-ask .btn:hover{background:transparent;color:#e3b04b}
 .ask100{font-weight:600;color:var(--ink);font-size:14px;border-left:3px solid #e3b04b;padding-left:10px;margin:2px 0}
+/* Dish photos on menu pages */
+.mph{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.mph.n2{grid-template-columns:repeat(2,1fr);max-width:66%}
+.mph.n1{grid-template-columns:1fr;max-width:33%}
+.mph figure{margin:0}
+.mph img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;border-radius:2px;background:var(--line)}
+.mph figcaption{font-size:12px;letter-spacing:.04em;color:var(--mute);margin-top:7px}
+@media (max-width:640px){.mph{gap:8px;margin-top:22px}.mph.n2{max-width:none}.mph.n1{max-width:60%}.mph figcaption{font-size:11px;line-height:1.3}}
